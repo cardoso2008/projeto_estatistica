@@ -10,12 +10,29 @@ def calcular_media () :
 def calcular_mediana () :
     pass
 
-def calcular_variancia () :
-    pass
+def calcular_variancia (var) :
+    dados = []
+    #media dos valores da lista
+    media = sum(dados) / len(dados)
+    #valor-media
+    soma = 0
+    for i in dados:
+        soma+=(i-media)**2
+    variancia = soma / (len(dados) - 1)
+    return variancia
 
 def obter_extremos () :
     pass
 
-dados = limpar_dados ( dados_sujos )
 
-print ( f" Dados processados : { dados }")
+
+dados = [3,4,5,6,7]
+#media dos valores da lista
+media = sum(dados) / len(dados)
+    #valor-media
+soma = 0
+for i in dados:
+    soma+=(i-media)**2
+variancia = soma / (len(dados) - 1)
+
+print(variancia)
