@@ -6,8 +6,16 @@ def limpar_dados (lista) :
 
 dados_limpos = limpar_dados(dados_sujos)
 
-def calcular_media () :
-    pass
+def calcular_media(lista):
+    soma = sum(lista)
+    quantidade = len(lista)
+    return soma / quantidade
+
+
+dados = limpar_dados(dados_sujos)
+
+media = calcular_media(dados)
+
 
 def calcular_mediana () :
     pass
