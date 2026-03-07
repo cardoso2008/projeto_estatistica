@@ -41,6 +41,16 @@ def calcular_variancia (var) :
     variancia = soma / (len(dados) - 1)
     return variancia
 
+def obter_extremos(dados):
+
+    if len(dados) == 0:
+        print("Erro: lista vazia")
+        return None
+
+    minimo = min(dados)
+    maximo = max(dados)
+
+    return [minimo, maximo]
 
 dados = limpar_dados ( dados_sujos )
 
