@@ -9,7 +9,8 @@ dados_limpos = limpar_dados(dados_sujos)
 def calcular_mediana (lista) :
     if not lista:
         return None
-    
+        
+    dados_ordenados = limpar_dados(dados_sujos)
     dados_ordenados = sorted(lista)
     n = len(dados_ordenados)
     meio = n // 2
