@@ -13,9 +13,14 @@ def calcular_mediana () :
 def calcular_variancia () :
     pass
 
-def obter_extremos () :
-    pass
+def obter_extremos(dados):
 
-dados = limpar_dados ( dados_sujos )
+    if len(dados) == 0:
+        print("Erro: lista vazia")
+        return None
 
-print ( f" Dados processados : { dados }")
+    minimo = min(dados)
+    maximo = max(dados)
+
+    return [minimo, maximo]
+
