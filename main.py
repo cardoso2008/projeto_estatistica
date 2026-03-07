@@ -24,4 +24,6 @@ def obter_extremos(dados):
 
     return [minimo, maximo]
 
+dados = limpar_dados ( dados_sujos )
+
 print ( f" Dados processados : { dados }")
