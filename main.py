@@ -6,8 +6,6 @@ def limpar_dados (lista) :
 
 dados_limpos = limpar_dados(dados_sujos)
 
-def calcular_media () :
-    pass
 def calcular_mediana (lista) :
     if not lista:
         return None
@@ -22,6 +20,14 @@ def calcular_mediana (lista) :
     
     # Caso par
     return (dados_ordenados[meio - 1] + dados_ordenados[meio]) / 2
+  
+def calcular_media(lista):
+    soma = sum(lista)
+    quantidade = len(lista)
+    return soma / quantidade
+
+dados = limpar_dados(dados_sujos)
+media = calcular_media(dados)
 
 def calcular_variancia () :
     pass
