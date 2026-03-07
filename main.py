@@ -24,3 +24,4 @@ def obter_extremos(dados):
 
     return [minimo, maximo]
 
+print ( f" Dados processados : { dados }")
