@@ -6,19 +6,28 @@ def limpar_dados (lista) :
 
 dados_limpos = limpar_dados(dados_sujos)
 
+def calcular_mediana (lista) :
+    if not lista:
+        return None
+    
+    dados_ordenados = sorted(lista)
+    n = len(dados_ordenados)
+    meio = n // 2
+    
+    # Caso ímpar
+    if n % 2 != 0:
+        return dados_ordenados[meio]
+    
+    # Caso par
+    return (dados_ordenados[meio - 1] + dados_ordenados[meio]) / 2
+  
 def calcular_media(lista):
     soma = sum(lista)
     quantidade = len(lista)
     return soma / quantidade
 
-
 dados = limpar_dados(dados_sujos)
-
 media = calcular_media(dados)
-
-
-def calcular_mediana () :
-    pass
 
 def calcular_variancia () :
     pass
